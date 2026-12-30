@@ -16,7 +16,7 @@ Power BI • Tableau • SQL • Python • Excel • SAS • Streamlit
 ## Projects
 
 - **RAG Knowledge Assistant:** A Python-based assistant that answers questions using information retrieved from personal notes and PDFs.
-- **Phishing URL Detection:** A machine learning project that identifies potentially malicious URLs, with a Power BI dashboard for visualizing trends.
+- **LinkGuard – Phishing URL Risk Detector:** A machine learning-powered application designed for BI professionals to assess suspicious links received through stakeholder communication. Trained on 549,346 labeled URLs using logistic regression. [Live Demo](https://finnpereira31-dot.github.io/linkguard-phishing-url-detector/) | [Source Code](https://github.com/finnpereira31-dot/linkguard-phishing-url-detector)
 - **Spotify Analysis Dashboard:** An analysis of listening data to identify user trends and engaging content.
 
 I’ll be adding project repositories and more details as I build out this portfolio.
